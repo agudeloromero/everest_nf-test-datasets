@@ -68,3 +68,14 @@ experimentally.
   (seqkit 2.2.0). Serves as the host transcriptome for the `test` profile's
   short-read host removal. It is a decoy sized for wiring checks, not a
   complete transcriptome — real host removal needs the full Ensembl file.
+
+- `adaptors.fa` — 27 Illumina adapter records: Trimmomatic's NexteraPE-PE, TruSeq2-PE,
+  TruSeq2-SE, TruSeq3-PE, TruSeq3-PE-2 and TruSeq3-SE sets combined. Recovered from a
+  pipeline work directory, md5-identical across four staged copies, then repaired: the
+  original was concatenated without trailing newlines, so five record headers had been
+  absorbed into the preceding sequence line and did not parse, and the three `PrefixPE`
+  pairs collided under one name. Newlines restored and each pair given its set name,
+  keeping the `/1` and `/2` suffixes Trimmomatic uses for palindrome pairing. No sequence
+  was changed. Original md5 `73b883ef6453ec4718c8ad39733b6d04`.
+- `Baltimore_group_ICT_2024_20250225_v3.txt` — Baltimore group lookup, ICTV 2024 release.
+  Recovered from a pipeline work directory, md5-identical across eight staged copies.
