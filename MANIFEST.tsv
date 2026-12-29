@@ -8,3 +8,4 @@ lysogen/MG1655_lambda_window.truth.tsv	400	1d026f4e984bd3813c72a09ae6913d3c
 reads/longreads_np/LAMBDA/LAMBDALR_R1.fastq.gz	1736606	0a33460e1d5a1f865bf1b9a018aca7c0
 reads/shortreads/PRJEB32062/ERR3274620_R1.spike.fq.gz	9174300	6e87b9b93e3aab87abe5f283ee777989
 reads/shortreads/PRJEB32062/ERR3274620_R2.spike.fq.gz	10773726	cd5c7a328b23d514bdcb730f6a8f1948
+reference/GRCh38_cdna_sample.fasta	2974446	b346bd7961588ec051d828534b0178b1

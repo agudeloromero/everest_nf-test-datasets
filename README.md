@@ -60,3 +60,11 @@ It does not establish boundary accuracy, completeness behaviour or detector sens
 as general properties — that would need several phage–host pairs and insertion sites in
 silico, and a real sequenced lysogen with integration confirmed across *attL* and *attR*
 experimentally.
+
+## reference/
+
+- `GRCh38_cdna_sample.fasta` — 936 transcripts sampled from Ensembl
+  `Homo_sapiens.GRCh38.cdna.all.fa` with `seqkit sample -s 1234 -p 0.002`
+  (seqkit 2.2.0). Serves as the host transcriptome for the `test` profile's
+  short-read host removal. It is a decoy sized for wiring checks, not a
+  complete transcriptome — real host removal needs the full Ensembl file.
