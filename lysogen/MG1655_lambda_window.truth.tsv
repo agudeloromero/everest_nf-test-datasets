@@ -1,0 +1,6 @@
+feature	start	end	length	note
+attL_core	75742	75756	15	shared host/phage core, boundary ambiguous
+prophage_phage_only	75757	124243	48487	unambiguously phage-derived
+attR_core	124244	124258	15	shared host/phage core, boundary ambiguous
+prophage_attL_to_attR	75742	124258	48517	full prophage incl. both cores
+sequence_total	1	199999	199999	window of NC_000913.3_lambda_lysogen at lysogen 731587-931585

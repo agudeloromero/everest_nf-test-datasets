@@ -1,0 +1,10 @@
+file	bytes	md5
+contigs/LAMBDA_contig.fasta	49254	2673530d6d1de933770f651c5c8af611
+lysogen/LYSOGEN_lr.fastq.gz	8970111	fc73ad4e4061efd7e1ce5166ea708f18
+lysogen/MG1655_lambda.fasta	4757233	18f3c758e262e7ac399dd51327ff7be0
+lysogen/MG1655_lambda.truth.tsv	373	d603882a4c006b2f22355236161e8b42
+lysogen/MG1655_lambda_window.fasta	202925	4ceaff5f2b58dede2372f3b5e4a5b2d7
+lysogen/MG1655_lambda_window.truth.tsv	400	1d026f4e984bd3813c72a09ae6913d3c
+reads/longreads_np/LAMBDA/LAMBDALR_R1.fastq.gz	1736606	0a33460e1d5a1f865bf1b9a018aca7c0
+reads/shortreads/PRJEB32062/ERR3274620_R1.spike.fq.gz	9174300	6e87b9b93e3aab87abe5f283ee777989
+reads/shortreads/PRJEB32062/ERR3274620_R2.spike.fq.gz	10773726	cd5c7a328b23d514bdcb730f6a8f1948

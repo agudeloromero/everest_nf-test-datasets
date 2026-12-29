@@ -1,0 +1,6 @@
+feature	start	end	length	note
+attL_core	807328	807342	15	shared host/phage core, boundary ambiguous
+prophage_phage_only	807343	855829	48487	unambiguously phage-derived
+attR_core	855830	855844	15	shared host/phage core, boundary ambiguous
+prophage_attL_to_attR	807328	855844	48517	full prophage incl. both cores
+sequence_total	1	4690154	4690154	NC_000913.3 + 48502 bp phage
